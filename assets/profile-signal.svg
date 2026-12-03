@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+  <title id="title">Kartik Bhargava</title>
+  <desc id="desc">Full-stack and backend engineer. A coral signal branches into teal paths across a midnight-green grid.</desc>
+  <defs>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.2" fill="#54847c"/></pattern>
+  </defs>
+  <rect width="1000" height="300" rx="12" fill="#102e2c"/>
+  <rect x="604" width="396" height="300" fill="url(#grid)"/>
+  <g fill="none" stroke="#7dc8b2" stroke-width="4">
+    <path d="M612 198h52q16 0 30-14l110-110q14-14 34-14h162"/>
+    <path d="M630 216h50q18 0 32-14l110-110q14-14 34-14h144" opacity=".7"/>
+    <path d="M648 234h50q18 0 32-14l110-110q14-14 34-14h126" opacity=".45"/>
+    <path d="M666 252h50q18 0 32-14l110-110q14-14 34-14h108" opacity=".25"/>
+  </g>
+  <path d="M602 174h54q17 0 32-15l27-27q13-13 28-13h33q16 0 31 15l57 57q16 16 38 16h98" fill="none" stroke="#ff956c" stroke-width="9"/>
+  <circle cx="602" cy="174" r="8" fill="#ff956c"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="50" y="58" font-size="18" letter-spacing="4" fill="#a3d9c7">FULL-STACK / BACKEND</text>
+    <text x="46" y="150" font-size="89" font-weight="700" letter-spacing="-4" fill="#faf3df">Kartik</text>
+    <text x="46" y="244" font-size="96" font-weight="700" letter-spacing="-4" fill="#faf3df">Bhargava<tspan fill="#ff956c">.</tspan></text>
+  </g>
+</svg>
