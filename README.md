@@ -1,18 +1,34 @@
-[![Kartik Bhargava · Software engineer](./assets/darkroom/opening.svg)](https://kartik-portfolio-6k36.vercel.app/)
+<a href="https://kartik-portfolio-6k36.vercel.app/"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/studio/portrait.png">
+  <img src="./assets/studio/portrait.gif" width="960" alt="Kartik Bhargava · Full-stack and backend engineer. Portrait dissolves into terminal art.">
+</picture></a>
 
-I’m Kartik. I build search tools, backend services, and machine learning demos. I’m open to full-stack and backend roles, including remote work.
+I’m Kartik. I build tools that find the source behind an answer, show what a model sees, and keep slow work out of a visitor’s way.
 
-[Portfolio](https://kartik-portfolio-6k36.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/kartik-bhargava-248796257) · [Email](mailto:kartikbhargava1111@gmail.com)
+[**Portfolio ↗**](https://kartik-portfolio-6k36.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/kartik-bhargava-248796257) · [Email](mailto:kartikbhargava1111@gmail.com)
 
 ## Selected work
 
-![DocPilot highlights a passage, Pulse.io routes a click, and Vision Navigation tracks a turn.](./assets/darkroom/project-strip.svg)
+<a href="https://github.com/Consoder/Vision-Based-Autonomous-Navigation-System"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/studio/navigation.png">
+  <img src="./assets/studio/navigation.gif" width="960" alt="Vision Navigation · Recorded gameplay with the steering model driving in Pygame.">
+</picture></a>
 
-**[DocPilot](https://github.com/Consoder/DocPilot)** finds answers in PDFs and runbooks. It combines keyword and vector search, then shows the passage behind each answer.
+Watch the steering prediction change as traffic approaches. I trained the model on 4,500+ frames and added Grad-CAM to inspect which pixels influenced a turn. [Explore Vision Navigation ↗](https://github.com/Consoder/Vision-Based-Autonomous-Navigation-System)
 
-**[Pulse.io](https://github.com/Consoder/Pulse.io)** sends visitors straight to their destination. Redis handles link lookups while a BullMQ worker records the click for the analytics dashboard.
+<a href="https://github.com/Consoder/DocPilot"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/studio/docpilot.png">
+  <img src="./assets/studio/docpilot.gif" width="960" alt="DocPilot · A canary deployment question returns a cited passage from the sample runbook.">
+</picture></a>
 
-**[Vision Navigation](https://github.com/Consoder/Vision-Based-Autonomous-Navigation-System)** steers a simulated car at about 25 FPS on CPU. A Grad-CAM overlay shows which parts of the road influenced each turn.
+Ask how to roll out a canary deployment. DocPilot retrieves the sample runbook passage specifying **10% of traffic for 20 minutes**, so you can check the answer yourself. [Explore DocPilot ↗](https://github.com/Consoder/DocPilot)
+
+<a href="https://github.com/Consoder/Pulse.io"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/studio/pulse.png">
+  <img src="./assets/studio/pulse.gif" width="960" alt="Pulse.io · A URL being entered into the live link creator.">
+</picture></a>
+
+One short link serves two people. Redis helps the visitor reach the destination quickly. A BullMQ worker processes the click for the link owner’s analytics. [Try Pulse.io ↗](https://pulse-io-psi.vercel.app/)
 
 More builds · [ROASTCODE](https://github.com/Consoder/ROASTCODE) · [CivicPulse](https://github.com/Consoder/CivicPulse) · [Notes API](https://github.com/Consoder/saas-notes-app) · [SMS classifier](https://github.com/Consoder/SMS-IDENTIFIER)
 
