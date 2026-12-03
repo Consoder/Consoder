@@ -1,27 +1,33 @@
-![Kartik Bhargava · Full-stack and backend engineer](./assets/profile-signal.svg)
+![Kartik Bhargava, full-stack and backend engineer, beside an illustrated portrait](./assets/editorial-cover.svg)
 
-I build APIs and the interfaces people use to make sense of their data. My favorite backend question is simple: **what actually needs to happen before the user gets a response?**
+[Portfolio ↗](https://kartik-portfolio-6k36.vercel.app/)　·　[LinkedIn ↗](https://www.linkedin.com/in/kartik-bhargava-248796257)　·　[Email me](mailto:kartikbhargava1111@gmail.com)
 
-Open to software engineering roles, including remote opportunities.  
-[Portfolio](https://kartik-portfolio-6k36.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/kartik-bhargava-248796257) · [Email me](mailto:kartikbhargava1111@gmail.com)
+I build APIs and the interfaces people use to explore their data. I’m studying computer science at SKIT and I’m open to full-stack and backend roles, including remote work.
 
-## Inside a project · Pulse.io
+## Pulse.io
 
-A short link has two users. The person clicking it wants to reach a page. The person sharing it wants to know which campaign worked. I built Pulse.io to serve both.
+*What should a visitor have to wait for when they click a short link?*
 
-**On click** → Express looks up the destination in Redis. On a cache miss, it reads from MongoDB and caches the result for the next visitor.  
-**After the click** → A BullMQ worker processes the analytics job. The React dashboard breaks traffic down by campaign, device, and geography.
+![Pulse.io request flow. A click reaches the link API, which returns the redirect and queues analytics separately through BullMQ.](./assets/pulse-routes.svg)
 
-[Explore the Pulse.io source →](https://github.com/Consoder/Pulse.io)
+**For the visitor** · Express looks up the destination in Redis and redirects them. On a cache miss, it reads from MongoDB and caches the destination for the next click.
 
-## More things I've built
+**For the link owner** · A BullMQ worker processes click data in the background. The dashboard shows which campaigns brought people in, where they came from, and which devices they used.
 
-| Project | An engineering choice |
-| --- | --- |
-| **[ROASTCODE](https://github.com/Consoder/ROASTCODE)** | A code reviewer for seven languages. A SHA-256 hash of the source lets FastAPI reuse a previous review from Redis when someone submits the same code again. |
-| **[Vision Navigation](https://github.com/Consoder/Vision-Based-Autonomous-Navigation-System)** | A driving simulator with a 121K-parameter steering model that runs on CPU. Grad-CAM overlays show which parts of a frame influenced a prediction. |
-| **[SaaS Notes](https://github.com/Consoder/saas-notes-app)** | A multi-tenant notes API with JWT authentication and role-based access. |
-| **[SMS Identifier](https://github.com/Consoder/SMS-IDENTIFIER)** | A spam classifier that uses TF-IDF to turn text messages into numerical features. |
+[Read the Pulse.io source ↗](https://github.com/Consoder/Pulse.io)
+
+## Selected builds
+
+### [ROASTCODE ↗](https://github.com/Consoder/ROASTCODE)
+
+A code reviewer for seven languages. Each submission gets a SHA-256 fingerprint, so when someone submits identical code, FastAPI can return the review already stored in Redis.
+
+### [Vision Navigation ↗](https://github.com/Consoder/Vision-Based-Autonomous-Navigation-System)
+
+A 121K-parameter steering model drives a simulator on CPU. Grad-CAM overlays let me inspect which parts of the road influenced a turn.
+
+**Also on my workbench** · [Multi-tenant notes API](https://github.com/Consoder/saas-notes-app) · [SMS spam classifier](https://github.com/Consoder/SMS-IDENTIFIER)
+
 
 ## Experience
 
