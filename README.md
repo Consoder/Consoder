@@ -8,4 +8,37 @@ When I design an API, I start with one question: **what does the person clicking
 
 <img src="./assets/rooftop/request-path.svg" alt="An API serves a cached response while a queue sends background work to a worker." width="560">
 
+## Experience
+
+**Veridia World** · Product Engineering Intern · Nov 2026–present  
+I build reporting and recovery workflows for a B2B outreach platform.
+
+**Wisflux** · Software Engineering Intern · May–Jul 2026  
+I built APIs, authentication flows, and dashboards for link analytics.
+
+**KisTechno** · Python & ML Intern · May–Jul 2025  
+I trained a steering model and added Grad-CAM overlays to see which parts of the road influenced a turn.
+
+**KisTechno** · Frontend Developer Intern · Jun–Jul 2024  
+I built reusable React dashboard components and split the code to improve initial load times.
+
+## Toolkit
+
+**Languages** · TypeScript, JavaScript, Python, SQL, C++, C  
+**Interfaces & APIs** · React, Next.js, Tailwind CSS, GSAP, Node.js, Express, FastAPI  
+**Data & ML** · PostgreSQL, MongoDB, Redis, TensorFlow, OpenCV  
+**Delivery** · Docker, GitHub Actions, AWS
+
+## Education & highlights
+
+**SKIT** · B.Tech in Computer Science & Engineering · Class of 2027 · **8.3 CGPA**
+
+- Placed **second at an IEEE hackathon** with a working prototype and go-to-market strategy.
+- Coordinated a **DevOps workshop for 100+ students**.
+
+**Credentials** · Oracle OCI AI Foundations Associate · HackerRank SQL (Advanced)  
+**Coursework** · AWS Cloud Quest: Cloud Practitioner · Google Cloud Vertex AI Prompt Design · Deloitte Data Analytics Job Simulation
+
+Open to full-stack and backend roles, including remote opportunities.
+
 [Browse my repositories ↗](https://github.com/Consoder?tab=repositories)
