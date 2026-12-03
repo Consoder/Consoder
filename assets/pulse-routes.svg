@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-labelledby="title">
+<title id="title">Pulse.io · A click leads to a redirect and queues analytics for a worker</title>
+<style>@media(prefers-reduced-motion:no-preference){.route{animation:trace 3.8s ease-in-out infinite}@keyframes trace{0%{stroke-dashoffset:58;opacity:0}15%,75%{opacity:1}100%{stroke-dashoffset:-540;opacity:0}}}</style>
+<rect width="1000" height="190" fill="#191d30"/>
+<g fill="none" stroke="#797b88" stroke-width="3"><path d="M113 95H516Q541 95 565 75L592 52Q607 40 624 40H712"/><path d="M516 95Q541 95 565 115L592 138Q607 150 624 150H712"/></g>
+<path class="route" d="M150 95H516Q541 95 565 75L592 52Q607 40 624 40H712" fill="none" stroke="#ff895c" stroke-width="4" stroke-dasharray="48 650"/>
+<g stroke="#f6ecd7" fill="#191d30" stroke-width="3"><circle cx="120" cy="95" r="8"/><circle cx="337" cy="95" r="8"/><circle cx="712" cy="40" r="7"/><circle cx="712" cy="150" r="7"/></g>
+<g fill="#f6ecd7" font-family="Georgia,serif" font-size="32"><text x="81" y="68">Click</text><text x="266" y="68">Link API</text><text x="740" y="50">Redirect</text><text x="740" y="160">Analytics</text></g>
+<text x="590" y="123" fill="#ffae8d" font-family="monospace" font-size="20">BullMQ</text></svg>
