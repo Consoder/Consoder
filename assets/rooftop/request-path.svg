@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="98" viewBox="0 0 640 98" role="img" aria-labelledby="title desc">
+  <title id="title">How I design a request path</title>
+  <desc id="desc">The API serves a cached response on the upper path. A queue hands background work to a worker on the lower path.</desc>
+  <style>
+    text { font-family: ui-monospace, Consolas, monospace; font-size: 21px; fill: #f4e9d8 }
+    .wire { fill: none; stroke: #637984; stroke-width: 2; stroke-dasharray: 4 4 }
+    .packet { font-size: 19px; font-weight: bold; fill: #a6eac3 }
+    .job { fill: #ffc487 }
+    @media (prefers-reduced-motion: no-preference) {
+      .fast { animation: request 3.8s linear infinite }
+      .slow { animation: queue 3.8s linear infinite }
+      @keyframes request { 0%, 8% { transform: translateX(0); opacity: 0 } 14% { opacity: 1 } 48% { transform: translateX(82px); opacity: 1 } 51%, 100% { transform: translateX(82px); opacity: 0 } }
+      @keyframes queue { 0%, 35% { transform: translateX(0); opacity: 0 } 43% { opacity: 1 } 84% { transform: translateX(82px); opacity: 1 } 91%, 100% { transform: translateX(82px); opacity: 0 } }
+    }
+  </style>
+  <rect width="640" height="98" rx="9" fill="#151c2b"/>
+  <g dominant-baseline="middle">
+    <text x="22" y="31">[ API ]</text>
+    <path class="wire" d="M119 31h93 M132 31v38h80 M326 31h132 M326 69h132"/>
+    <text x="218" y="31">cache</text><text x="218" y="69">queue</text>
+    <text x="470" y="31">response</text><text x="470" y="69">worker</text>
+    <text class="packet fast" x="343" y="30">&gt;</text>
+    <text class="packet job slow" x="343" y="68">&gt;</text>
+  </g>
+</svg>
