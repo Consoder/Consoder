@@ -1,58 +1,57 @@
-![Kartik Bhargava, full-stack and backend engineer, beside an illustrated portrait](./assets/editorial-cover.svg)
+![Kartik Bhargava · Full-stack and backend engineer](./assets/motion/cover.svg)
 
-[Portfolio ↗](https://kartik-portfolio-6k36.vercel.app/)　·　[LinkedIn ↗](https://www.linkedin.com/in/kartik-bhargava-248796257)　·　[Email me](mailto:kartikbhargava1111@gmail.com)
+[**Portfolio ↗**](https://kartik-portfolio-6k36.vercel.app/)　 [LinkedIn ↗](https://www.linkedin.com/in/kartik-bhargava-248796257)　 [Email ↗](mailto:kartikbhargava1111@gmail.com)
 
-I build APIs and the interfaces people use to explore their data. I’m studying computer science at SKIT and I’m open to full-stack and backend roles, including remote work.
+I build for the moment someone clicks, submits code, or turns a steering wheel. Here are three projects where that moment shaped the design.
 
-## Pulse.io
+## Selected projects
 
-*What should a visitor have to wait for when they click a short link?*
+[![Pulse.io · Link analytics · Open repository](./assets/motion/pulse.svg)](https://github.com/Consoder/Pulse.io)
 
-![Pulse.io request flow. A click reaches the link API, which returns the redirect and queues analytics separately through BullMQ.](./assets/pulse-routes.svg)
+A visitor wants the link to open. A campaign owner wants to know who clicked. **Pulse.io handles those on separate paths.** Express resolves the destination through Redis or MongoDB, while a BullMQ worker processes the click for the analytics dashboard.
 
-**For the visitor** · Express looks up the destination in Redis and redirects them. On a cache miss, it reads from MongoDB and caches the destination for the next click.
+[Explore Pulse.io ↗](https://github.com/Consoder/Pulse.io)　 ·　 `Express` `Redis` `BullMQ`
 
-**For the link owner** · A BullMQ worker processes click data in the background. The dashboard shows which campaigns brought people in, where they came from, and which devices they used.
+[![ROASTCODE · Code review · Open repository](./assets/motion/roast.svg)](https://github.com/Consoder/ROASTCODE)
 
-[Read the Pulse.io source ↗](https://github.com/Consoder/Pulse.io)
+Submitting the same code twice used to mean paying the analysis cost twice. **ROASTCODE fingerprints the source with SHA-256** so FastAPI can reuse a cached review. It checks code across seven languages.
 
-## Selected builds
+[Explore ROASTCODE ↗](https://github.com/Consoder/ROASTCODE)　 ·　 `FastAPI` `Redis` `Next.js`
 
-### [ROASTCODE ↗](https://github.com/Consoder/ROASTCODE)
+[![Vision Navigation · Behavioral cloning · Open repository](./assets/motion/vision.svg)](https://github.com/Consoder/Vision-Based-Autonomous-Navigation-System)
 
-A code reviewer for seven languages. Each submission gets a SHA-256 fingerprint, so when someone submits identical code, FastAPI can return the review already stored in Redis.
+A steering prediction tells me *where* the car will turn. A Grad-CAM overlay helps me investigate *why*. I trained a 121K-parameter model and built a simulator where I could watch its decisions frame by frame on CPU.
 
-### [Vision Navigation ↗](https://github.com/Consoder/Vision-Based-Autonomous-Navigation-System)
+[Explore Vision Navigation ↗](https://github.com/Consoder/Vision-Based-Autonomous-Navigation-System)　 ·　 `TensorFlow` `OpenCV` `Pygame`
 
-A 121K-parameter steering model drives a simulator on CPU. Grad-CAM overlays let me inspect which parts of the road influenced a turn.
+More code　 [Multi-tenant notes API ↗](https://github.com/Consoder/saas-notes-app)　 [SMS spam classifier ↗](https://github.com/Consoder/SMS-IDENTIFIER)
 
-**Also on my workbench** · [Multi-tenant notes API](https://github.com/Consoder/saas-notes-app) · [SMS spam classifier](https://github.com/Consoder/SMS-IDENTIFIER)
+## ![Experience and toolkit](./assets/motion/practice.svg)
 
-
-## Experience
-
-**Wisflux Pvt. Ltd.** · Full-Stack Engineering Intern · May–Jun 2026  
+**Wisflux Pvt. Ltd.**　·　Full-Stack Engineering Intern　·　May–Jun 2026  
 Built REST endpoints and authorization features for a MERN link-management platform.
 
-**KisTechno Software Pvt. Ltd.** · Python & Machine Learning Intern · May–Jul 2025  
-Collected driving frames, trained a steering model, and evaluated it in a simulator. After mentor feedback, I added Grad-CAM overlays to inspect what the model saw.
+**KisTechno Software Pvt. Ltd.**　·　Python & Machine Learning Intern　·　May–Jul 2025  
+Collected driving frames, trained a steering model, and added Grad-CAM overlays after mentor feedback.
 
-**SKIT** · B.Tech in Computer Science & Engineering · Class of 2027 · 8.3 CGPA
+**SKIT**　·　B.Tech in Computer Science & Engineering　·　Class of 2027　·　8.3 CGPA
 
-<details>
-<summary><strong>Tools I work with</strong></summary>
-
-- **Languages** · TypeScript, JavaScript, Python, C++, C, SQL
-- **Applications** · React, Next.js, Tailwind CSS, Node.js, Express, FastAPI
-- **Data & delivery** · PostgreSQL, MongoDB, Redis, Docker, AWS, GitHub Actions
-
-</details>
+| What I build | What I use |
+| --- | --- |
+| Interfaces | TypeScript, JavaScript, React, Next.js, Tailwind CSS |
+| Services | Python, Node.js, Express, FastAPI, SQL |
+| Storage & delivery | PostgreSQL, MongoDB, Redis, Docker, AWS, GitHub Actions |
+| Systems & algorithms | C++, C |
 
 <details>
-<summary><strong>Highlights &amp; coursework</strong></summary>
+<summary>Hackathons, teaching &amp; coursework</summary>
 
-- Placed second at an IEEE hackathon with a working prototype and go-to-market strategy.
-- Coordinated a DevOps workshop for 100+ students.
+- Second place at an IEEE hackathon for a working prototype and go-to-market strategy.
+- Coordinated a DevOps workshop for more than 100 students.
 - HackerRank SQL (Advanced) · AWS Cloud Practitioner Essentials · Google Vertex AI Prompt Design · Deloitte Data Analytics Job Simulation
 
 </details>
+
+[![Get in touch · Open to remote roles · Email Kartik](./assets/motion/contact.svg)](mailto:kartikbhargava1111@gmail.com)
+
+I’m open to full-stack and backend roles. [Email me](mailto:kartikbhargava1111@gmail.com) or [find me on LinkedIn](https://www.linkedin.com/in/kartik-bhargava-248796257).
