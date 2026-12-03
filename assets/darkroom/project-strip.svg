@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="166" viewBox="0 0 960 166" role="img" aria-labelledby="title desc">
+  <title id="title">DocPilot, Pulse.io, and Vision Navigation</title>
+  <desc id="desc">A passage is highlighted, a request branches, and a model tracks a bend in the road.</desc>
+  <defs>
+    <style>
+      .ink { fill: none; stroke: #e8decb; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round }
+      .accent { fill: none; stroke: #ffae81; stroke-width: 3.5; stroke-linecap: round }
+      .label { fill: #f6eddc; font: 24px Georgia, serif; text-anchor: middle }
+      @media (prefers-reduced-motion: no-preference) {
+        .passage { animation: select 5s ease-in-out infinite }
+        .packet { animation: travel 4s linear infinite }
+        .focus { animation: aim 5.5s ease-in-out infinite alternate }
+        @keyframes select { 0%, 15%, 100% { transform: translateY(0) } 45%, 70% { transform: translateY(13px) } }
+        @keyframes travel { to { stroke-dashoffset: -168 } }
+        @keyframes aim { to { transform: translate(12px, -4px) } }
+      }
+    </style>
+  </defs>
+  <rect width="960" height="166" rx="8" fill="#242323"/>
+  <path d="M320 20v126m320-126v126" stroke="#524c46"/>
+  <g transform="translate(160 0)">
+    <path class="ink" d="M-39 17h59l19 19v68h-78z M20 17v20h19"/>
+    <rect class="passage" x="-29" y="57" width="56" height="10" rx="2" fill="#c47752"/>
+    <path class="ink" d="M-24 47h26m-26 15h44m-44 13h47m-47 13h31"/>
+    <text class="label" y="142">DocPilot</text>
+  </g>
+  <g transform="translate(480 0)">
+    <path class="ink" d="M-88 65h60c28 0 29-29 57-29h50 M-30 65c28 0 30 28 58 28h51"/>
+    <path class="accent packet" stroke-dasharray="10 158" d="M-88 65h60c28 0 29-29 57-29h50"/>
+    <g fill="#242323" stroke="#e8decb" stroke-width="2.5"><circle cx="-88" cy="65" r="5"/><circle cx="82" cy="36" r="5"/><circle cx="82" cy="93" r="5"/></g>
+    <text class="label" y="142">Pulse.io</text>
+  </g>
+  <g transform="translate(800 0)">
+    <path class="ink" d="M-95 103c49-32 80-35 105-53 13-9 16-18 19-30 M94 103C66 71 61 58 61 45c0-7 1-16 3-25"/>
+    <path d="M-4 103c19-24 43-40 50-61l4-20" fill="none" stroke="#baafa0" stroke-width="2.5" stroke-dasharray="9 8"/>
+    <path class="accent focus" d="M4 56V46h11m42 0h11v10m0 13v10H57m-42 0H4V69"/>
+    <text class="label" y="142">Vision Navigation</text>
+  </g>
+</svg>
