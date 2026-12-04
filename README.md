@@ -13,9 +13,7 @@
 
 I follow loose threads. When my driving simulator took a turn, I added an overlay so I could see which pixels influenced the steering model. That same curiosity shows up in my backend work: if a job stops halfway through, I want to know what finished, what failed, and where it can safely resume.
 
-<a href="https://kartik-portfolio-6k36.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/rooftop/midnight-studio.jpg"><img src="./assets/rooftop/after-hours.gif" alt="Kartik’s rooftop studio after dark. The illustrated city and portrait dissolve into ASCII and return." width="960"></picture></a>
-
-<p align="center"><img src="./assets/rooftop/loose-thread.svg" width="570" alt="A loose thread unwinds into a light bulb."></p>
+<a href="https://kartik-portfolio-6k36.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/rooftop/portrait-close-still.svg"><img src="./assets/rooftop/portrait-close.svg" alt="Kartik’s rooftop studio after dark. The illustrated city and portrait dissolve into ASCII and return." width="960"></picture></a>
 
 <h2><img src="./assets/rooftop/experience-heading.svg" width="368" alt="My Experience"></h2>
 
