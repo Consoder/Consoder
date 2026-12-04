@@ -115,14 +115,59 @@
   </tr>
 </table>
 
-## Education & highlights
+<a name="education--highlights"></a>
+<a name="education"></a>
+<h2><picture><source media="(max-width: 820px)" srcset="./assets/rooftop/education-heading.svg 1.75x"><img src="./assets/rooftop/education-heading.svg" alt="Education"></picture></h2>
 
-**SKIT** · B.Tech in Computer Science & Engineering · Class of 2027 · **8.3 CGPA**
+<table>
+  <tr>
+    <th align="left" valign="top" scope="row">Degree</th>
+    <td width="850">B.Tech in Computer Science &amp; Engineering at <strong>SKIT</strong>.</td>
+  </tr>
+  <tr>
+    <th align="left" valign="top" scope="row">Academics</th>
+    <td>Class of 2027 · <strong>8.3 CGPA</strong></td>
+  </tr>
+  <tr>
+    <th align="left" valign="top" scope="row">Hackathon</th>
+    <td>Placed <strong>second at an IEEE hackathon</strong> with a working prototype and go-to-market strategy.</td>
+  </tr>
+  <tr>
+    <th align="left" valign="top" scope="row">Workshop</th>
+    <td>Coordinated a <strong>DevOps workshop for 100+ students</strong>.</td>
+  </tr>
+</table>
 
-- Placed **second at an IEEE hackathon** with a working prototype and go-to-market strategy.
-- Coordinated a **DevOps workshop for 100+ students**.
+<a name="credentials"></a>
+<h2><picture><source media="(max-width: 820px)" srcset="./assets/rooftop/credentials-heading.svg 1.75x"><img src="./assets/rooftop/credentials-heading.svg" alt="Credentials"></picture></h2>
 
-**Credentials** · Oracle OCI AI Foundations Associate · HackerRank SQL (Advanced)  
-**Coursework** · AWS Cloud Quest: Cloud Practitioner · Google Cloud Vertex AI Prompt Design · Deloitte Data Analytics Job Simulation
+<table>
+  <tr>
+    <th align="left" valign="top" scope="row">Oracle</th>
+    <td width="850">OCI 2025 Certified AI Foundations Associate</td>
+  </tr>
+  <tr>
+    <th align="left" valign="top" scope="row">HackerRank</th>
+    <td>SQL (Advanced) Skills Certification</td>
+  </tr>
+</table>
+
+<a name="coursework"></a>
+<h2><picture><source media="(max-width: 820px)" srcset="./assets/rooftop/coursework-heading.svg 1.75x"><img src="./assets/rooftop/coursework-heading.svg" alt="Coursework"></picture></h2>
+
+<table>
+  <tr>
+    <th align="left" valign="top" scope="row">AWS</th>
+    <td width="850">Cloud Quest: Cloud Practitioner</td>
+  </tr>
+  <tr>
+    <th align="left" valign="top" scope="row">Google Cloud</th>
+    <td>Vertex AI – Prompt Design Skill Badge</td>
+  </tr>
+  <tr>
+    <th align="left" valign="top" scope="row">Deloitte</th>
+    <td>Data Analytics Job Simulation</td>
+  </tr>
+</table>
 
 [Browse my repositories ↗](https://github.com/Consoder?tab=repositories)

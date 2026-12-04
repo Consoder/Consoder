@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="368" height="64" viewBox="0 0 368 64" role="img" aria-labelledby="title">
+  <title id="title">Education</title>
+  <style>
+    text { fill: #242333; font: 800 45px system-ui, sans-serif; letter-spacing: -2px }
+    .rail { stroke: #367266 } .node { fill: #367266 }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #f6ebd8 } .rail { stroke: #95cdbb } .node { fill: #95cdbb }
+    }
+  </style>
+  <path class="rail" d="M8 15v34" stroke-width="2"/>
+  <g class="node"><circle cx="8" cy="15" r="5"/><circle cx="8" cy="32" r="3.5"/><circle cx="8" cy="49" r="3.5"/></g>
+  <text x="26" y="48" textLength="219" lengthAdjust="spacingAndGlyphs">Education</text>
+</svg>
