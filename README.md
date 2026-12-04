@@ -14,13 +14,11 @@
 <a name="about-me"></a>
 <h2><picture><source media="(max-width: 820px)" srcset="./assets/rooftop/about-heading.svg 1.75x"><img src="./assets/rooftop/about-heading.svg" alt="About Me"></picture></h2>
 
-<a href="https://kartik-portfolio-6k36.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/rooftop/portrait-close-still.svg"><img align="right" width="33%" src="./assets/rooftop/portrait-close.svg" alt="Kartik in his illustrated rooftop studio"></picture></a>
+<p><strong>I’m Kartik, a full-stack engineer with a focus on backend systems.</strong> I’m studying computer science at SKIT and building software across the stack, from React dashboards to APIs and background workers. I like tracing a feature all the way from a click on the screen to the code that handles it.</p>
 
-<p><strong>I’m Kartik, a full-stack engineer.</strong></p>
+<p><strong>What I build.</strong> At Veridia World, I worked on an outreach platform for <strong>3,323 business leads</strong>. I built reporting workflows and added recovery steps so an interrupted job could resume. At Wisflux, I worked on the other side of that experience, turning link activity into dashboards people could explore.</p>
 
-<p>I build interfaces, APIs, and background jobs. I like tracing what happens after a click, from the screen to the code that handles it.</p>
-
-<p>When my driving simulator took a turn, I wanted to know what it saw. I added an overlay to show which parts of the road influenced its steering.</p>
+<p><strong>How I think.</strong> When my driving simulator took a turn, I wanted to know what the model saw. I added <strong>Grad-CAM overlays</strong> to highlight the parts of the road that influenced its steering. That’s the part of engineering I enjoy most: being able to explain why a system behaved the way it did.</p>
 
 </td></tr>
 </table>
