@@ -43,6 +43,38 @@
   </tr>
 </table>
 
+<a name="toolkit"></a>
+<a name="tech-stack"></a>
+<h2><picture><source media="(max-width: 820px)" srcset="./assets/rooftop/tech-stack-heading.svg 1.75x"><img src="./assets/rooftop/tech-stack-heading.svg" alt="Tech Stack"></picture></h2>
+
+<table>
+  <tr>
+    <th align="left" valign="top" scope="row">Languages</th>
+    <td width="800"><code>TypeScript</code> <code>JavaScript</code> <code>Python</code> <code>SQL</code> <code>C++</code> <code>C</code></td>
+  </tr>
+  <tr>
+    <th align="left" valign="top" scope="row">Frontend</th>
+    <td><code>React</code> <code>Next.js</code> <code>Tailwind CSS</code> <code>GSAP</code></td>
+  </tr>
+  <tr>
+    <th align="left" valign="top" scope="row">Backend</th>
+    <td><code>Node.js</code> <code>Express</code> <code>FastAPI</code></td>
+  </tr>
+  <tr>
+    <th align="left" valign="top" scope="row">Databases</th>
+    <td><code>PostgreSQL</code> <code>MongoDB</code> <code>Redis</code></td>
+  </tr>
+  <tr>
+    <th align="left" valign="top" scope="row">ML &amp; vision</th>
+    <td><code>TensorFlow</code> <code>OpenCV</code></td>
+  </tr>
+  <tr>
+    <th align="left" valign="top" scope="row">Deployment</th>
+    <td><code>Docker</code> <code>GitHub Actions</code> <code>AWS</code></td>
+  </tr>
+</table>
+
+<a name="my-experience"></a>
 <h2><picture><source media="(max-width: 820px)" srcset="./assets/rooftop/experience-heading.svg 1.75x"><img src="./assets/rooftop/experience-heading.svg" alt="My Experience"></picture></h2>
 
 <table><tr><td width="900" valign="top">
@@ -84,34 +116,18 @@
 </ul>
 </td></tr></table>
 
-<a name="toolkit"></a>
-<a name="tech-stack"></a>
-<h2><picture><source media="(max-width: 820px)" srcset="./assets/rooftop/tech-stack-heading.svg 1.75x"><img src="./assets/rooftop/tech-stack-heading.svg" alt="Tech Stack"></picture></h2>
+<a name="credentials"></a>
+<a name="my-certifications"></a>
+<h2><picture><source media="(max-width: 820px)" srcset="./assets/rooftop/credentials-heading.svg 1.75x"><img src="./assets/rooftop/credentials-heading.svg" alt="My Certifications"></picture></h2>
 
 <table>
   <tr>
-    <th align="left" valign="top" scope="row">Languages</th>
-    <td width="800"><code>TypeScript</code> <code>JavaScript</code> <code>Python</code> <code>SQL</code> <code>C++</code> <code>C</code></td>
+    <th align="left" valign="top" scope="row">Oracle</th>
+    <td width="850">OCI 2025 Certified AI Foundations Associate</td>
   </tr>
   <tr>
-    <th align="left" valign="top" scope="row">Frontend</th>
-    <td><code>React</code> <code>Next.js</code> <code>Tailwind CSS</code> <code>GSAP</code></td>
-  </tr>
-  <tr>
-    <th align="left" valign="top" scope="row">Backend</th>
-    <td><code>Node.js</code> <code>Express</code> <code>FastAPI</code></td>
-  </tr>
-  <tr>
-    <th align="left" valign="top" scope="row">Databases</th>
-    <td><code>PostgreSQL</code> <code>MongoDB</code> <code>Redis</code></td>
-  </tr>
-  <tr>
-    <th align="left" valign="top" scope="row">ML &amp; vision</th>
-    <td><code>TensorFlow</code> <code>OpenCV</code></td>
-  </tr>
-  <tr>
-    <th align="left" valign="top" scope="row">Deployment</th>
-    <td><code>Docker</code> <code>GitHub Actions</code> <code>AWS</code></td>
+    <th align="left" valign="top" scope="row">HackerRank</th>
+    <td>SQL (Advanced) Skills Certification</td>
   </tr>
 </table>
 
@@ -135,38 +151,6 @@
   <tr>
     <th align="left" valign="top" scope="row">Workshop</th>
     <td>Coordinated a <strong>DevOps workshop for 100+ students</strong>.</td>
-  </tr>
-</table>
-
-<a name="credentials"></a>
-<h2><picture><source media="(max-width: 820px)" srcset="./assets/rooftop/credentials-heading.svg 1.75x"><img src="./assets/rooftop/credentials-heading.svg" alt="Credentials"></picture></h2>
-
-<table>
-  <tr>
-    <th align="left" valign="top" scope="row">Oracle</th>
-    <td width="850">OCI 2025 Certified AI Foundations Associate</td>
-  </tr>
-  <tr>
-    <th align="left" valign="top" scope="row">HackerRank</th>
-    <td>SQL (Advanced) Skills Certification</td>
-  </tr>
-</table>
-
-<a name="coursework"></a>
-<h2><picture><source media="(max-width: 820px)" srcset="./assets/rooftop/coursework-heading.svg 1.75x"><img src="./assets/rooftop/coursework-heading.svg" alt="Coursework"></picture></h2>
-
-<table>
-  <tr>
-    <th align="left" valign="top" scope="row">AWS</th>
-    <td width="850">Cloud Quest: Cloud Practitioner</td>
-  </tr>
-  <tr>
-    <th align="left" valign="top" scope="row">Google Cloud</th>
-    <td>Vertex AI – Prompt Design Skill Badge</td>
-  </tr>
-  <tr>
-    <th align="left" valign="top" scope="row">Deloitte</th>
-    <td>Data Analytics Job Simulation</td>
   </tr>
 </table>
 

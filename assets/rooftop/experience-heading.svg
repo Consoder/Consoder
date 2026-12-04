@@ -1,13 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="368" height="64" viewBox="0 0 368 64" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="64" viewBox="0 0 390 64" role="img" aria-labelledby="title">
   <title id="title">My Experience</title>
   <style>
-    text { fill: #242333; font: 800 45px system-ui, sans-serif; letter-spacing: -2px }
-    .rail { stroke: #367266 } .node { fill: #367266 }
+    .icon { color: #367266; }
+    text { fill: #242333; font: 800 45px system-ui, sans-serif; letter-spacing: -2px; }
     @media (prefers-color-scheme: dark) {
-      text { fill: #f6ebd8 } .rail { stroke: #95cdbb } .node { fill: #95cdbb }
+      .icon { color: #95cdbb; }
+      text { fill: #f6ebd8; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .arrival { animation: arrival 3.6s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes arrival { 0%, 38% { transform: scale(.75); opacity: 0; } 52% { opacity: .65; } 88%, 100% { transform: scale(1.2); opacity: 0; } }
     }
   </style>
-  <path class="rail" d="M8 15v34" stroke-width="2"/>
-  <g class="node"><circle cx="8" cy="15" r="5"/><circle cx="8" cy="32" r="3.5"/><circle cx="8" cy="49" r="3.5"/></g>
-  <text x="26" y="48" textLength="331" lengthAdjust="spacingAndGlyphs">My Experience</text>
+  <g class="icon" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 46V35q0-6 6-6h13q7 0 7-7v-7"/>
+    <circle cx="10" cy="47" r="4.1" fill="currentColor"/>
+    <circle cx="23" cy="29" r="3.2" fill="currentColor"/>
+    <circle cx="36" cy="13" r="4.5"/>
+    <circle class="arrival" cx="36" cy="13" r="7.8" stroke-width="1.7" opacity=".55"/>
+  </g>
+  <text x="54" y="48" textLength="331" lengthAdjust="spacingAndGlyphs">My Experience</text>
 </svg>
