@@ -7,46 +7,54 @@
 
 ---
 
-<a href="https://kartik-portfolio-6k36.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/rooftop/midnight-studio.jpg"><img src="./assets/rooftop/after-hours.gif" alt="Kartik’s rooftop studio after dark. The illustrated city and portrait dissolve into ASCII and return." width="960"></picture></a>
-
 ## About Me
 
-I’m Kartik, a software engineer drawn to full-stack development and automation. I like following a question from the interface down to the code that answers it. What happens after someone clicks? Which work can run in the background? Where does the system pick up if a job stops halfway through?
+**I follow loose threads.** I’m Kartik, a full-stack engineer who likes figuring out what happens behind the screen. When a steering model turns left, I want to see which pixels mattered. When an automation stops halfway through a job, I want to know exactly where it can pick up again.
 
-That curiosity shapes how I build APIs: cache the lookups people repeat, return the response they need, and let a worker handle the rest.
+<a href="https://kartik-portfolio-6k36.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/rooftop/midnight-studio.jpg"><img src="./assets/rooftop/after-hours.gif" alt="Kartik’s rooftop studio after dark. The illustrated city and portrait dissolve into ASCII and return." width="960"></picture></a>
 
-<img src="./assets/rooftop/request-path.svg" alt="An API serves a cached response while a queue sends background work to a worker." width="560">
+<p align="center"><img src="./assets/rooftop/loose-thread.svg" width="570" alt="A loose thread unwinds into a light bulb."></p>
 
 <h2><img src="./assets/rooftop/experience-heading.svg" width="368" alt="My Experience"></h2>
 
-### Veridia World
+<table><tr><td width="900" valign="top">
+<h3>Veridia World</h3>
+<p><strong>Product Engineering Intern</strong><br><code>Nov 2026 – present</code></p>
+<ul>
+<li>Designed KNOCK, a B2B outreach platform for <strong>3,323 leads</strong>. Its browser automation processed <strong>879 websites in one day</strong>.</li>
+<li>Developed 20 Python modules with <strong>195 passing tests</strong> across 6,200+ lines of application and test code.</li>
+<li>Shipped cloud workflows with keyless authentication, adaptive rate limiting, and crash recovery. Added live dashboards, AI-assisted reports, and automated health checks.</li>
+</ul>
+</td></tr></table>
 
-**Product Engineering Intern** · *Nov 2026 – present*
+<table><tr><td width="900" valign="top">
+<h3>Wisflux Pvt. Ltd.</h3>
+<p><strong>Software Engineer Intern</strong><br><code>May – Jul 2026</code></p>
+<ul>
+<li>Built REST APIs and PostgreSQL data modules for a link analytics platform.</li>
+<li>Implemented JWT and Google OAuth sign-in, and built interactive dashboards for exploring link traffic.</li>
+<li>Improved reliability through integration tests, debugging, and structured code reviews.</li>
+</ul>
+</td></tr></table>
 
-- Designed KNOCK, a B2B outreach platform managing **3,323 business leads**. Its concurrent browser automation processed **879 websites in one day**.
-- Developed 20 Python modules with **195 passing automated tests** across 6,200+ lines of application and test code.
-- Deployed cloud workflows with keyless authentication, adaptive rate limiting, and crash recovery. Added live dashboards, AI-assisted reporting, and automated health checks.
+<table><tr><td width="900" valign="top">
+<h3>KisTechno Software Pvt. Ltd.</h3>
+<p><strong>Python &amp; Machine Learning Intern</strong><br><code>May – Jul 2025</code></p>
+<ul>
+<li>Trained a steering model on <strong>4,500+ driving frames</strong> using behavioral cloning. It reached <strong>94.1% validation accuracy</strong>.</li>
+<li>Kept the network to 121K trainable parameters so it could predict steering at about <strong>25 FPS on CPU</strong>.</li>
+<li>Added Grad-CAM overlays to inspect which regions of the road influenced each prediction.</li>
+</ul>
+</td></tr></table>
 
-### Wisflux Pvt. Ltd.
-
-**Software Engineer Intern** · *May – Jul 2026*
-
-- Built REST APIs and PostgreSQL data modules for a link analytics platform.
-- Implemented sign-in with JWT and Google OAuth, and built interactive dashboards for exploring link traffic.
-- Used integration tests, debugging, and code reviews to improve reliability across the application.
-
-### KisTechno Software Pvt. Ltd.
-
-**Python & Machine Learning Intern** · *May – Jul 2025*
-
-- Trained a steering model by behavioral cloning on **4,500+ driving frames**, reaching **94.1% validation accuracy**.
-- Kept the network to **121K trainable parameters** so it could predict steering at about **25 FPS on CPU**.
-- Added Grad-CAM overlays to see which regions of the road image influenced each prediction.
-
-**Frontend Developer Intern** · *Jun – Jul 2024*
-
-- Built responsive React dashboards from reusable components for desktop and mobile.
-- Split the frontend into modules and lazy-loaded components to improve initial page loads and make the code easier to maintain.
+<table><tr><td width="900" valign="top">
+<h3>KisTechno Software Pvt. Ltd.</h3>
+<p><strong>Frontend Developer Intern</strong><br><code>Jun – Jul 2024</code></p>
+<ul>
+<li>Built responsive React dashboards from reusable components for desktop and mobile.</li>
+<li>Used code splitting and lazy loading to reduce the JavaScript needed on the first visit and keep the frontend easier to maintain.</li>
+</ul>
+</td></tr></table>
 
 ## Toolkit
 
