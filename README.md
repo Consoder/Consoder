@@ -1,9 +1,6 @@
 <p align="center">
-  <img src="./assets/rooftop/kartik-wordmark.svg" width="960" alt="Kartik Bhargava"><br>
-  <img src="./assets/rooftop/engineer-subheading.svg" width="480" alt="Full-stack &amp; Backend Engineer">
-</p>
-
-<p align="center">
+  <img src="./assets/rooftop/kartik-wordmark.svg" width="770" alt="Kartik Bhargava"><br>
+  <img src="./assets/rooftop/engineer-subheading.svg" width="440" alt="Full-stack &amp; Backend Engineer"><br>
   <a href="https://kartik-portfolio-6k36.vercel.app/"><img src="./assets/rooftop/portfolio-icon.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;<strong>Portfolio</strong></a> &nbsp; <a href="https://www.linkedin.com/in/kartik-bhargava-248796257"><img src="./assets/rooftop/linkedin-icon.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;<strong>LinkedIn</strong></a> &nbsp; <a href="mailto:kartikbhargava1111@gmail.com"><img src="./assets/rooftop/email-icon.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;<strong>Email</strong></a>
 </p>
 
