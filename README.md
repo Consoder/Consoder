@@ -1,14 +1,13 @@
 <table>
 <tr>
-<td width="75%" align="left" valign="middle">
+<td width="640" align="left" valign="middle">
 
-<p><picture><source media="(max-width: 820px)" srcset="./assets/rooftop/kartik-signature.svg 1.6490385x"><img src="./assets/rooftop/kartik-signature.svg" alt="Kartik Bhargava"></picture></p>
-<h3>Full-stack &amp; Backend Engineer</h3>
+<h3><picture><source media="(max-width: 820px)" srcset="./assets/rooftop/kartik-signature.svg 1.6490385x"><img src="./assets/rooftop/kartik-signature.svg" alt="Kartik Bhargava"></picture><br>Full-stack &amp; Backend Engineer</h3>
 <p>🟢 <strong>Open to work</strong><br>SDE, backend &amp; full-stack roles · Open to remote work</p>
-<p align="left"><a href="https://kartik-portfolio-6k36.vercel.app/"><img src="./assets/rooftop/portfolio-icon.svg" width="22" height="22" align="absmiddle" alt="">&nbsp;Portfolio</a> · <a href="https://www.linkedin.com/in/kartik-bhargava-248796257"><img src="./assets/rooftop/linkedin-icon.svg" width="22" height="22" align="absmiddle" alt="">&nbsp;LinkedIn</a> · <a href="mailto:kartikbhargava1111@gmail.com"><img src="./assets/rooftop/email-icon.svg" width="22" height="22" align="absmiddle" alt="">&nbsp;Email</a></p>
+<p><a href="https://kartik-portfolio-6k36.vercel.app/"><img src="./assets/rooftop/contact-portfolio.svg" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/kartik-bhargava-248796257"><img src="./assets/rooftop/contact-linkedin.svg" alt="LinkedIn"></a> <a href="mailto:kartikbhargava1111@gmail.com"><img src="./assets/rooftop/contact-email.svg" alt="Email"></a></p>
 
 </td>
-<td width="25%" align="right" valign="middle">
+<td width="206" align="right" valign="middle">
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/rooftop/kartik-hiii-still.png"><img width="160" src="./assets/rooftop/kartik-hiii.gif" alt="Kartik waves and says hiii"></picture>
 </td>
 </tr>
