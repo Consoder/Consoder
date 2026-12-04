@@ -43,6 +43,15 @@
   </tr>
 </table>
 
+<p>
+  <picture>
+    <source media="(max-width: 1000px) and (prefers-reduced-motion: reduce)" srcset="./assets/rooftop/dividers/tech-stack-compact.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rooftop/dividers/tech-stack-wide.png">
+    <source media="(max-width: 1000px)" srcset="./assets/rooftop/dividers/tech-stack-compact.gif">
+    <img src="./assets/rooftop/dividers/tech-stack-wide.gif" width="100%" alt="">
+  </picture>
+</p>
+
 <a name="toolkit"></a>
 <a name="tech-stack"></a>
 <h2><picture><source media="(max-width: 820px)" srcset="./assets/rooftop/tech-stack-heading.svg 1.75x"><img src="./assets/rooftop/tech-stack-heading.svg" alt="Tech Stack"></picture></h2>
@@ -73,6 +82,15 @@
     <td><code>Docker</code> <code>GitHub Actions</code> <code>AWS</code></td>
   </tr>
 </table>
+
+<p>
+  <picture>
+    <source media="(max-width: 1000px) and (prefers-reduced-motion: reduce)" srcset="./assets/rooftop/dividers/experience-compact.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rooftop/dividers/experience-wide.png">
+    <source media="(max-width: 1000px)" srcset="./assets/rooftop/dividers/experience-compact.gif">
+    <img src="./assets/rooftop/dividers/experience-wide.gif" width="100%" alt="">
+  </picture>
+</p>
 
 <a name="my-experience"></a>
 <h2><picture><source media="(max-width: 820px)" srcset="./assets/rooftop/experience-heading.svg 1.75x"><img src="./assets/rooftop/experience-heading.svg" alt="My Experience"></picture></h2>
@@ -116,6 +134,15 @@
 </ul>
 </td></tr></table>
 
+<p>
+  <picture>
+    <source media="(max-width: 1000px) and (prefers-reduced-motion: reduce)" srcset="./assets/rooftop/dividers/certifications-compact.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rooftop/dividers/certifications-wide.png">
+    <source media="(max-width: 1000px)" srcset="./assets/rooftop/dividers/certifications-compact.gif">
+    <img src="./assets/rooftop/dividers/certifications-wide.gif" width="100%" alt="">
+  </picture>
+</p>
+
 <a name="credentials"></a>
 <a name="my-certifications"></a>
 <h2><picture><source media="(max-width: 820px)" srcset="./assets/rooftop/certifications-heading.svg 1.75x"><img src="./assets/rooftop/certifications-heading.svg" alt="My Certifications"></picture></h2>
@@ -130,6 +157,15 @@
     <td>SQL (Advanced) Skills Certification</td>
   </tr>
 </table>
+
+<p>
+  <picture>
+    <source media="(max-width: 1000px) and (prefers-reduced-motion: reduce)" srcset="./assets/rooftop/dividers/education-compact.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rooftop/dividers/education-wide.png">
+    <source media="(max-width: 1000px)" srcset="./assets/rooftop/dividers/education-compact.gif">
+    <img src="./assets/rooftop/dividers/education-wide.gif" width="100%" alt="">
+  </picture>
+</p>
 
 <a name="education--highlights"></a>
 <a name="education"></a>
