@@ -189,5 +189,3 @@
     <td>Coordinated a <strong>DevOps workshop for 100+ students</strong>.</td>
   </tr>
 </table>
-
-[Browse my repositories ↗](https://github.com/Consoder?tab=repositories)
