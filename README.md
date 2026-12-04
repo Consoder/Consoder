@@ -1,14 +1,19 @@
 <p align="center">
   <img src="./assets/rooftop/kartik-wordmark.svg" width="770" alt="Kartik Bhargava"><br>
-  <strong>Full-stack &amp; Backend Engineer</strong><br>
-  <a href="https://kartik-portfolio-6k36.vercel.app/"><img src="./assets/rooftop/portfolio-icon.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;<strong>Portfolio</strong></a> &nbsp; <a href="https://www.linkedin.com/in/kartik-bhargava-248796257"><img src="./assets/rooftop/linkedin-icon.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;<strong>LinkedIn</strong></a> &nbsp; <a href="mailto:kartikbhargava1111@gmail.com"><img src="./assets/rooftop/email-icon.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;<strong>Email</strong></a>
+  <img src="./assets/rooftop/engineer-subheading.svg" width="520" alt="Full-stack &amp; Backend Engineer">
 </p>
+
+<h3 align="center"><a href="https://kartik-portfolio-6k36.vercel.app/"><img src="./assets/rooftop/portfolio-icon.svg" width="22" height="22" align="absmiddle" alt=""> Portfolio</a> &nbsp; <a href="https://www.linkedin.com/in/kartik-bhargava-248796257"><img src="./assets/rooftop/linkedin-icon.svg" width="22" height="22" align="absmiddle" alt=""> LinkedIn</a> &nbsp; <a href="mailto:kartikbhargava1111@gmail.com"><img src="./assets/rooftop/email-icon.svg" width="22" height="22" align="absmiddle" alt=""> Email</a></h3>
 
 ---
 
 <a href="https://kartik-portfolio-6k36.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/rooftop/midnight-studio.jpg"><img src="./assets/rooftop/after-hours.gif" alt="Kartik’s rooftop studio after dark. The illustrated city and portrait dissolve into ASCII and return." width="960"></picture></a>
 
-When I design an API, I start with one question: **what does the person clicking actually need to wait for?** I cache repeat lookups and send background work to a queue.
+## About Me
+
+I’m Kartik, a software engineer drawn to full-stack development and automation. I like following a question from the interface down to the code that answers it. What happens after someone clicks? Which work can run in the background? Where does the system pick up if a job stops halfway through?
+
+That curiosity shapes how I build APIs: cache the lookups people repeat, return the response they need, and let a worker handle the rest.
 
 <img src="./assets/rooftop/request-path.svg" alt="An API serves a cached response while a queue sends background work to a worker." width="560">
 
@@ -16,33 +21,32 @@ When I design an API, I start with one question: **what does the person clicking
 
 ### Veridia World
 
-**Product Engineering Intern**  
-`Nov 2026 – present`
+**Product Engineering Intern** · *Nov 2026 – present*
 
-- Built KNOCK, an outreach platform for **3,323 business leads**, with dashboards that track outreach activity.
-- Added crash recovery and health monitoring so interrupted jobs can resume and failures are visible.
+- Designed KNOCK, a B2B outreach platform managing **3,323 business leads**. Its concurrent browser automation processed **879 websites in one day**.
+- Developed 20 Python modules with **195 passing automated tests** across 6,200+ lines of application and test code.
+- Deployed cloud workflows with keyless authentication, adaptive rate limiting, and crash recovery. Added live dashboards, AI-assisted reporting, and automated health checks.
 
-### Wisflux
+### Wisflux Pvt. Ltd.
 
-**Software Engineering Intern**  
-`May – Jul 2026`
+**Software Engineer Intern** · *May – Jul 2026*
 
-- Built REST APIs backed by PostgreSQL and added Google sign-in for a link analytics platform.
-- Built dashboards that let link owners explore traffic by campaign, device, and location.
+- Built REST APIs and PostgreSQL data modules for a link analytics platform.
+- Implemented sign-in with JWT and Google OAuth, and built interactive dashboards for exploring link traffic.
+- Used integration tests, debugging, and code reviews to improve reliability across the application.
 
-### KisTechno
+### KisTechno Software Pvt. Ltd.
 
-**Python & Machine Learning Intern**  
-`May – Jul 2025`
+**Python & Machine Learning Intern** · *May – Jul 2025*
 
-- Trained a steering model on **4,500+ driving frames**. It ran at about **25 FPS on CPU** in a Pygame simulator.
-- Added Grad-CAM overlays to inspect which parts of the road influenced each steering decision.
+- Trained a steering model by behavioral cloning on **4,500+ driving frames**, reaching **94.1% validation accuracy**.
+- Kept the network to **121K trainable parameters** so it could predict steering at about **25 FPS on CPU**.
+- Added Grad-CAM overlays to see which regions of the road image influenced each prediction.
 
-**Frontend Developer Intern**  
-`Jun – Jul 2024`
+**Frontend Developer Intern** · *Jun – Jul 2024*
 
-- Built reusable React dashboard components for desktop and mobile.
-- Split the application into smaller bundles and loaded components on demand to reduce the initial JavaScript download.
+- Built responsive React dashboards from reusable components for desktop and mobile.
+- Split the frontend into modules and lazy-loaded components to improve initial page loads and make the code easier to maintain.
 
 ## Toolkit
 
