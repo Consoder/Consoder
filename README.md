@@ -1,6 +1,6 @@
 <table>
   <tr>
-    <td width="60%" valign="middle">
+    <td width="600" valign="middle">
       <h3>
         <picture><source media="(max-width: 360px)" srcset="./assets/rooftop/kartik-signature.svg 2x"><source media="(max-width: 540px)" srcset="./assets/rooftop/kartik-signature.svg 1.65x"><img src="./assets/rooftop/kartik-signature.svg" alt="Kartik Bhargava"></picture><br>
         Full-stack &amp; Backend Engineer
@@ -27,7 +27,7 @@
 <table>
   <tr>
     <th align="left" valign="top" scope="row">Currently</th>
-    <td width="740">Product Engineering Intern at <strong>Veridia World</strong> · CS at <strong>SKIT</strong>, class of 2027.</td>
+    <td width="800">Product Engineering Intern at <strong>Veridia World</strong> · CS at <strong>SKIT</strong>, class of 2027.</td>
   </tr>
   <tr>
     <th align="left" valign="top" scope="row">Full-stack</th>
