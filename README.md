@@ -9,19 +9,15 @@
 
 ## About Me
 
-<table>
-<tr>
-<td width="900" valign="top">
+<a href="https://kartik-portfolio-6k36.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/rooftop/portrait-close-still.svg"><img align="right" width="33%" src="./assets/rooftop/portrait-close.svg" alt="Kartik in his illustrated rooftop studio"></picture></a>
 
-<p align="center"><a href="https://kartik-portfolio-6k36.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/rooftop/portrait-close-still.svg"><img src="./assets/rooftop/portrait-close.svg" alt="Kartik’s rooftop studio after dark. The illustrated city and portrait dissolve into ASCII and return." width="520"></picture></a></p>
+### I’m Kartik, a full-stack engineer.
 
-<p><strong>I’m Kartik, a full-stack engineer. I like knowing what happens on the other side of a click.</strong></p>
+I like figuring out what happens on the other side of a click. I build interfaces, APIs, and background jobs, then trace how they behave when someone actually uses them.
 
-<p>When my driving simulator took a turn, I wanted to know what it saw. I added an overlay to show which pixels influenced the steering. I bring that same curiosity to backend work, tracing interrupted jobs so they can pick up where they left off.</p>
+When my driving simulator took a turn, I wanted to know what it saw. I added an overlay to show which parts of the road influenced its steering.
 
-</td>
-</tr>
-</table>
+<br clear="all">
 
 <h2><img src="./assets/rooftop/experience-heading.svg" width="368" alt="My Experience"></h2>
 
