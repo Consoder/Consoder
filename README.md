@@ -19,10 +19,12 @@
 <a name="about-me"></a>
 <h2><picture><source media="(max-width: 820px)" srcset="./assets/rooftop/about-heading.svg 1.75x"><img src="./assets/rooftop/about-heading.svg" alt="About Me"></picture></h2>
 
+<p>I’m Kartik, a computer science student at SKIT and a <strong>product engineering intern at Veridia World</strong>. I build across the stack, from React dashboards to the workers behind them. I like following a click through a system to see what the user actually experiences.</p>
+
 <ul>
-<li><strong>What I build</strong> · APIs, background workers, and the React dashboards that make their data useful.</li>
-<li><strong>At Veridia World</strong> · I built reporting and recovery workflows for an outreach platform handling <strong>3,323 leads</strong>.</li>
-<li><strong>What makes me curious</strong> · I added <strong>Grad-CAM</strong> to my driving simulator to see which pixels influenced each turn.</li>
+<li><strong>Backend engineering.</strong> I tested a short-link service with its analytics queue paused. The visitor reached the destination immediately, and the dashboard counted the click once the worker caught up.</li>
+<li><strong>Reliable automation.</strong> At Veridia, I built browser workflows that processed <strong>879 websites in one day</strong>, with rate limits and recovery steps for interrupted jobs.</li>
+<li><strong>Verifiable AI.</strong> In document search, I show the passage behind an answer. In my driving simulator, I use Grad-CAM to show which parts of the road influenced a turn.</li>
 </ul>
 
 </td></tr>
