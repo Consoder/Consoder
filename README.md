@@ -13,7 +13,7 @@
 <tr>
 <td width="900" valign="top">
 
-<a href="https://kartik-portfolio-6k36.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/rooftop/portrait-close-still.svg"><img src="./assets/rooftop/portrait-close.svg" alt="Kartik’s rooftop studio after dark. The illustrated city and portrait dissolve into ASCII and return." width="960"></picture></a>
+<p align="center"><a href="https://kartik-portfolio-6k36.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/rooftop/portrait-close-still.svg"><img src="./assets/rooftop/portrait-close.svg" alt="Kartik’s rooftop studio after dark. The illustrated city and portrait dissolve into ASCII and return." width="520"></picture></a></p>
 
 <p><strong>I’m Kartik, a full-stack engineer. I like knowing what happens on the other side of a click.</strong></p>
 
