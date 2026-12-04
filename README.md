@@ -1,4 +1,4 @@
-<p align="left"><picture><source media="(max-width: 820px)" srcset="./assets/rooftop/kartik-signature.svg 1.6490385x"><img src="./assets/rooftop/kartik-signature.svg" alt="Kartik Bhargava"></picture></p>
+<p align="left"><picture><source media="(max-width: 820px)" srcset="./assets/rooftop/kartik-signature-wave.svg 1.6490385x"><img src="./assets/rooftop/kartik-signature-wave.svg" alt="Kartik Bhargava, with a waving hiii doodle"></picture></p>
 
 ### Full-stack & Backend Engineer
 
@@ -13,8 +13,6 @@
 
 <a name="about-me"></a>
 <h2><picture><source media="(max-width: 820px)" srcset="./assets/rooftop/about-heading.svg 1.75x"><img src="./assets/rooftop/about-heading.svg" alt="About Me"></picture></h2>
-
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/rooftop/kartik-hiii-still.png"><img align="right" width="24%" src="./assets/rooftop/kartik-hiii.gif" alt="Hand-drawn Kartik waves and says hiii"></picture>
 
 <p><strong>I’m Kartik, a full-stack engineer with a focus on backend systems.</strong> I’m studying computer science at SKIT and building software across the stack, from React dashboards to APIs and background workers. I like tracing a feature all the way from a click on the screen to the code that handles it.</p>
 
