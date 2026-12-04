@@ -1,13 +1,4 @@
 <h3>
-  <picture>
-    <source media="(max-width: 360px) and (prefers-reduced-motion: reduce)" srcset="./assets/rooftop/kartik-hiii-still.png 4.65x">
-    <source media="(max-width: 540px) and (prefers-reduced-motion: reduce)" srcset="./assets/rooftop/kartik-hiii-still.png 3.25x">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rooftop/kartik-hiii-still.png 1.85x">
-    <source media="(max-width: 360px)" srcset="./assets/rooftop/kartik-hiii.gif 4.65x">
-    <source media="(max-width: 540px)" srcset="./assets/rooftop/kartik-hiii.gif 3.25x">
-    <source media="(min-width: 541px)" srcset="./assets/rooftop/kartik-hiii.gif 1.85x">
-    <img align="right" src="./assets/rooftop/kartik-hiii.gif" alt="Kartik waves hello">
-  </picture>
   <picture><source media="(max-width: 360px)" srcset="./assets/rooftop/kartik-signature.svg 2x"><source media="(max-width: 540px)" srcset="./assets/rooftop/kartik-signature.svg 1.65x"><img src="./assets/rooftop/kartik-signature.svg" alt="Kartik Bhargava"></picture><br>
   Full-stack &amp; Backend Engineer
 </h3>
@@ -23,22 +14,24 @@
 <a name="about-me"></a>
 <h2><picture><source media="(max-width: 820px)" srcset="./assets/rooftop/about-heading.svg 1.75x"><img src="./assets/rooftop/about-heading.svg" alt="About Me"></picture></h2>
 
-<table>
+<table width="100%">
   <tr>
-    <th align="left" valign="top" scope="row">Currently</th>
-    <td width="740">Product Engineering Intern at <strong>Veridia World</strong> · CS at <strong>SKIT</strong>, class of 2027.</td>
+    <td width="60%"><strong>Currently</strong><br>Product Engineering Intern at <strong>Veridia World</strong> · CS at <strong>SKIT</strong>, class of 2027.</td>
+    <td rowspan="4" width="40%" align="center" valign="middle">
+      <picture>
+        <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rooftop/kartik-hiii-still.png">
+        <img src="./assets/rooftop/kartik-hiii.gif" width="100%" alt="Kartik waving and saying hiii">
+      </picture>
+    </td>
   </tr>
   <tr>
-    <th align="left" valign="top" scope="row">Full-stack</th>
-    <td><strong>React dashboards</strong> and <strong>PostgreSQL-backed APIs</strong> for link analytics.</td>
+    <td><strong>Full-stack</strong><br><strong>React dashboards</strong> and <strong>PostgreSQL-backed APIs</strong> for link analytics.</td>
   </tr>
   <tr>
-    <th align="left" valign="top" scope="row">Automation</th>
-    <td>My Python workflows processed <strong>879 websites in one day</strong>.</td>
+    <td><strong>Automation</strong><br>My Python workflows processed <strong>879 websites in one day</strong>.</td>
   </tr>
   <tr>
-    <th align="left" valign="top" scope="row">Search</th>
-    <td>My document search tool pairs each answer with its <strong>source passage</strong>.</td>
+    <td><strong>Search</strong><br>My document search tool pairs each answer with its <strong>source passage</strong>.</td>
   </tr>
 </table>
 
