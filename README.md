@@ -1,8 +1,13 @@
-<h1 align="center"><img src="./assets/rooftop/kartik-wordmark.svg" width="960" alt="Kartik Bhargava"></h1>
+<p align="center">
+  <img src="./assets/rooftop/kartik-wordmark.svg" width="960" alt="Kartik Bhargava"><br>
+  <img src="./assets/rooftop/engineer-subheading.svg" width="480" alt="Full-stack &amp; Backend Engineer">
+</p>
 
-<p align="center"><img src="./assets/rooftop/engineer-subheading.svg" alt="Full-stack &amp; Backend Engineer" width="480"></p>
+<p align="center">
+  <a href="https://kartik-portfolio-6k36.vercel.app/"><img src="./assets/rooftop/portfolio-icon.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;<strong>Portfolio</strong></a> &nbsp; <a href="https://www.linkedin.com/in/kartik-bhargava-248796257"><img src="./assets/rooftop/linkedin-icon.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;<strong>LinkedIn</strong></a> &nbsp; <a href="mailto:kartikbhargava1111@gmail.com"><img src="./assets/rooftop/email-icon.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;<strong>Email</strong></a>
+</p>
 
-<p align="center"><a href="https://kartik-portfolio-6k36.vercel.app/">Portfolio ↗</a> · <a href="https://www.linkedin.com/in/kartik-bhargava-248796257">LinkedIn</a> · <a href="mailto:kartikbhargava1111@gmail.com">Email</a></p>
+---
 
 <a href="https://kartik-portfolio-6k36.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/rooftop/midnight-studio.jpg"><img src="./assets/rooftop/after-hours.gif" alt="Kartik’s rooftop studio after dark. The illustrated city and portrait dissolve into ASCII and return." width="960"></picture></a>
 
