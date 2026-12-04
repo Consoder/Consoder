@@ -13,11 +13,11 @@
 </tr>
 </table>
 
-<table>
-<tr><td width="900" valign="top">
-
 <a name="about-me"></a>
 <h2><picture><source media="(max-width: 820px)" srcset="./assets/rooftop/about-heading.svg 1.75x"><img src="./assets/rooftop/about-heading.svg" alt="About Me"></picture></h2>
+
+<table>
+<tr><td width="900" valign="top">
 
 <p>I’m Kartik, a computer science student at SKIT and a <strong>product engineering intern at Veridia World</strong>. I build across the stack, from React dashboards to the workers behind them. I like following a click through a system to see what the user actually experiences.</p>
 
