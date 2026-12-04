@@ -118,7 +118,7 @@
 
 <a name="credentials"></a>
 <a name="my-certifications"></a>
-<h2><picture><source media="(max-width: 820px)" srcset="./assets/rooftop/credentials-heading.svg 1.75x"><img src="./assets/rooftop/credentials-heading.svg" alt="My Certifications"></picture></h2>
+<h2><picture><source media="(max-width: 820px)" srcset="./assets/rooftop/certifications-heading.svg 1.75x"><img src="./assets/rooftop/certifications-heading.svg" alt="My Certifications"></picture></h2>
 
 <table>
   <tr>
@@ -133,7 +133,7 @@
 
 <a name="education--highlights"></a>
 <a name="education"></a>
-<h2><picture><source media="(max-width: 820px)" srcset="./assets/rooftop/education-heading.svg 1.75x"><img src="./assets/rooftop/education-heading.svg" alt="Education"></picture></h2>
+<h2><picture><source media="(max-width: 820px)" srcset="./assets/rooftop/education-book-heading.svg 1.75x"><img src="./assets/rooftop/education-book-heading.svg" alt="Education"></picture></h2>
 
 <table>
   <tr>
