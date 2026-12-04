@@ -1,6 +1,6 @@
 <p align="center">
   <img src="./assets/rooftop/kartik-wordmark.svg" width="770" alt="Kartik Bhargava"><br>
-  <img src="./assets/rooftop/engineer-subheading.svg" width="440" alt="Full-stack &amp; Backend Engineer"><br>
+  <strong>Full-stack &amp; Backend Engineer</strong><br>
   <a href="https://kartik-portfolio-6k36.vercel.app/"><img src="./assets/rooftop/portfolio-icon.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;<strong>Portfolio</strong></a> &nbsp; <a href="https://www.linkedin.com/in/kartik-bhargava-248796257"><img src="./assets/rooftop/linkedin-icon.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;<strong>LinkedIn</strong></a> &nbsp; <a href="mailto:kartikbhargava1111@gmail.com"><img src="./assets/rooftop/email-icon.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;<strong>Email</strong></a>
 </p>
 
@@ -12,19 +12,33 @@ When I design an API, I start with one question: **what does the person clicking
 
 <img src="./assets/rooftop/request-path.svg" alt="An API serves a cached response while a queue sends background work to a worker." width="560">
 
-## Experience
+## My Experience
 
-**Veridia World** · Product Engineering Intern · Nov 2026–present  
-I build reporting and recovery workflows for a B2B outreach platform.
+### Veridia World
 
-**Wisflux** · Software Engineering Intern · May–Jul 2026  
-I built APIs, authentication flows, and dashboards for link analytics.
+**Product Engineering Intern** · Nov 2026–present
 
-**KisTechno** · Python & ML Intern · May–Jul 2025  
-I trained a steering model and added Grad-CAM overlays to see which parts of the road influenced a turn.
+- Build reporting workflows for KNOCK, a B2B outreach platform.
+- Design recovery steps so interrupted outreach jobs can resume.
 
-**KisTechno** · Frontend Developer Intern · Jun–Jul 2024  
-I built reusable React dashboard components and split the code to improve initial load times.
+### Wisflux
+
+**Software Engineering Intern** · May–Jul 2026
+
+- Built REST APIs and sign-in flows for a link analytics platform.
+- Built dashboards for exploring link traffic by campaign, device, and location.
+
+### KisTechno
+
+**Python & ML Intern** · May–Jul 2025
+
+- Trained a steering model on 4,500+ driving frames and ran it in a Pygame simulator.
+- Added Grad-CAM overlays to show which parts of the road influenced each turn.
+
+**Frontend Developer Intern** · Jun–Jul 2024
+
+- Built reusable React dashboard components for desktop and mobile.
+- Used code splitting and lazy loading to reduce the amount of JavaScript loaded on startup.
 
 ## Toolkit
 
