@@ -7,17 +7,19 @@
 
 ---
 
-## About Me
+<table>
+<tr><td width="900" valign="top">
+
+<h2><strong>About Me</strong></h2>
 
 <a href="https://kartik-portfolio-6k36.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/rooftop/portrait-close-still.svg"><img align="right" width="33%" src="./assets/rooftop/portrait-close.svg" alt="Kartik in his illustrated rooftop studio"></picture></a>
 
-### I’m Kartik, a full-stack engineer.
+<p>I’m Kartik, a full-stack engineer. I like figuring out what happens on the other side of a click. I build interfaces, APIs, and background jobs, then trace how they behave when someone actually uses them.</p>
 
-I like figuring out what happens on the other side of a click. I build interfaces, APIs, and background jobs, then trace how they behave when someone actually uses them.
+<p>When my driving simulator took a turn, I wanted to know what it saw. I added an overlay to show which parts of the road influenced its steering.</p>
 
-When my driving simulator took a turn, I wanted to know what it saw. I added an overlay to show which parts of the road influenced its steering.
-
-<br clear="all">
+</td></tr>
+</table>
 
 <h2><img src="./assets/rooftop/experience-heading.svg" width="368" alt="My Experience"></h2>
 
