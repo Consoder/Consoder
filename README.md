@@ -1,9 +1,10 @@
-<p align="center">
-  <img src="./assets/rooftop/kartik-wordmark.svg" width="770" alt="Kartik Bhargava"><br>
-  <img src="./assets/rooftop/engineer-subheading.svg" width="520" alt="Full-stack &amp; Backend Engineer">
-</p>
+<p align="left"><picture><source media="(max-width: 820px)" srcset="./assets/rooftop/kartik-signature.svg 1.6490385x"><img src="./assets/rooftop/kartik-signature.svg" alt="Kartik Bhargava"></picture></p>
 
-<h3 align="center"><a href="https://kartik-portfolio-6k36.vercel.app/"><img src="./assets/rooftop/portfolio-icon.svg" width="22" height="22" align="absmiddle" alt=""> Portfolio</a> &nbsp; <a href="https://www.linkedin.com/in/kartik-bhargava-248796257"><img src="./assets/rooftop/linkedin-icon.svg" width="22" height="22" align="absmiddle" alt=""> LinkedIn</a> &nbsp; <a href="mailto:kartikbhargava1111@gmail.com"><img src="./assets/rooftop/email-icon.svg" width="22" height="22" align="absmiddle" alt=""> Email</a></h3>
+### Full-stack & Backend Engineer
+
+🟢 **Open to work** · SDE, Backend & Full-Stack roles · Remote welcome
+
+<p align="left"><a href="https://kartik-portfolio-6k36.vercel.app/"><img src="./assets/rooftop/portfolio-icon.svg" width="22" height="22" align="absmiddle" alt=""> Portfolio</a> &nbsp; <a href="https://www.linkedin.com/in/kartik-bhargava-248796257"><img src="./assets/rooftop/linkedin-icon.svg" width="22" height="22" align="absmiddle" alt=""> LinkedIn</a> &nbsp; <a href="mailto:kartikbhargava1111@gmail.com"><img src="./assets/rooftop/email-icon.svg" width="22" height="22" align="absmiddle" alt=""> Email</a></p>
 
 ---
 
@@ -81,7 +82,5 @@
 
 **Credentials** · Oracle OCI AI Foundations Associate · HackerRank SQL (Advanced)  
 **Coursework** · AWS Cloud Quest: Cloud Practitioner · Google Cloud Vertex AI Prompt Design · Deloitte Data Analytics Job Simulation
-
-Open to full-stack and backend roles, including remote opportunities.
 
 [Browse my repositories ↗](https://github.com/Consoder?tab=repositories)
