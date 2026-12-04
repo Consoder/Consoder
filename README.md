@@ -15,9 +15,9 @@
 <p>🟢 <strong>Open to work</strong> · SDE, backend &amp; full-stack roles, including remote</p>
 
 <p>
-  <a href="https://kartik-portfolio-6k36.vercel.app/"><img src="./assets/rooftop/contact-portfolio.svg" alt="Portfolio"></a>&nbsp;
-  <a href="https://www.linkedin.com/in/kartik-bhargava-248796257"><img src="./assets/rooftop/contact-linkedin.svg" alt="LinkedIn"></a>&nbsp;
-  <a href="mailto:kartikbhargava1111@gmail.com"><img src="./assets/rooftop/contact-email.svg" alt="Email"></a>
+  <a href="https://kartik-portfolio-6k36.vercel.app/"><img width="98" height="36" src="./assets/rooftop/contact-portfolio.svg" alt="Portfolio"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/kartik-bhargava-248796257"><img width="96" height="36" src="./assets/rooftop/contact-linkedin.svg" alt="LinkedIn"></a>&nbsp;
+  <a href="mailto:kartikbhargava1111@gmail.com"><img width="77" height="36" src="./assets/rooftop/contact-email.svg" alt="Email"></a>
 </p>
 
 <a name="about-me"></a>
