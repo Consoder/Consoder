@@ -1,1 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="83" height="26" viewBox="0 0 83 26" role="img" aria-label="Portfolio"><style>svg{color:#245d92}@media(prefers-color-scheme:dark){svg{color:#83c4fc}}</style><g stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="13" r="7"/><ellipse cx="10" cy="13" rx="3.1" ry="7"/><path d="M3 13h14"/></g><text x="22" y="18" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="currentColor">Portfolio</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="102" height="36" viewBox="0 0 102 36" role="img" aria-labelledby="title">
+  <title id="title">Portfolio</title>
+  <style>
+    svg { color: #ffffff; }
+    .button { fill: #235f50; stroke: #235f50; }
+    @media (prefers-color-scheme: dark) {
+      svg { color: #102c24; }
+      .button { fill: #9ed7c3; stroke: #9ed7c3; }
+    }
+  </style>
+  <rect class="button" x=".5" y=".5" width="101" height="35" rx="8"/>
+  <g transform="translate(11 10)" stroke="currentColor" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="8" cy="8" r="6.5"/><ellipse cx="8" cy="8" rx="2.8" ry="6.5"/><path d="M1.5 8h13"/>
+  </g>
+  <text x="33" y="23" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="currentColor">Portfolio</text>
+</svg>

@@ -1,32 +1,43 @@
-<table>
-<tr>
-<td width="640" align="left" valign="middle">
+<h3>
+  <picture>
+    <source media="(max-width: 540px) and (prefers-reduced-motion: reduce)" srcset="./assets/rooftop/kartik-hiii-still.png 3.25x">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rooftop/kartik-hiii-still.png 1.85x">
+    <source media="(max-width: 540px)" srcset="./assets/rooftop/kartik-hiii.gif 3.25x">
+    <source media="(min-width: 541px)" srcset="./assets/rooftop/kartik-hiii.gif 1.85x">
+    <img align="right" src="./assets/rooftop/kartik-hiii.gif" alt="Kartik waves hello">
+  </picture>
+  <picture><source media="(max-width: 540px)" srcset="./assets/rooftop/kartik-signature.svg 1.65x"><img src="./assets/rooftop/kartik-signature.svg" alt="Kartik Bhargava"></picture><br>
+  Full-stack &amp; Backend Engineer
+</h3>
 
-<h3><picture><source media="(max-width: 820px)" srcset="./assets/rooftop/kartik-signature.svg 1.6490385x"><img src="./assets/rooftop/kartik-signature.svg" alt="Kartik Bhargava"></picture><br>Full-stack &amp; Backend Engineer</h3>
-<p>🟢 <strong>Open to work</strong><br>SDE, backend &amp; full-stack roles · Open to remote work</p>
-<p><a href="https://kartik-portfolio-6k36.vercel.app/"><img src="./assets/rooftop/contact-portfolio.svg" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/kartik-bhargava-248796257"><img src="./assets/rooftop/contact-linkedin.svg" alt="LinkedIn"></a> <a href="mailto:kartikbhargava1111@gmail.com"><img src="./assets/rooftop/contact-email.svg" alt="Email"></a></p>
+<p>🟢 <strong>Open to work</strong> · SDE, backend &amp; full-stack roles, including remote</p>
 
-</td>
-<td width="206" align="right" valign="middle">
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/rooftop/kartik-hiii-still.png"><img width="160" src="./assets/rooftop/kartik-hiii.gif" alt="Kartik waves and says hiii"></picture>
-</td>
-</tr>
-</table>
+<p>
+  <a href="https://kartik-portfolio-6k36.vercel.app/"><img src="./assets/rooftop/contact-portfolio.svg" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/kartik-bhargava-248796257"><img src="./assets/rooftop/contact-linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:kartikbhargava1111@gmail.com"><img src="./assets/rooftop/contact-email.svg" alt="Email"></a>
+</p>
 
 <a name="about-me"></a>
 <h2><picture><source media="(max-width: 820px)" srcset="./assets/rooftop/about-heading.svg 1.75x"><img src="./assets/rooftop/about-heading.svg" alt="About Me"></picture></h2>
 
 <table>
-<tr><td width="900" valign="top">
-
-<ul>
-<li>I study <strong>computer science at SKIT</strong> (class of 2027) and work as a <strong>Product Engineering Intern at Veridia World</strong>.</li>
-<li>I build <strong>React dashboards</strong> and <strong>PostgreSQL-backed APIs</strong> to help people explore link traffic.</li>
-<li>My <strong>Python browser automation</strong> at Veridia processed <strong>879 websites in one day</strong>.</li>
-<li>I built a <strong>document search tool</strong> that shows the original passage behind each answer.</li>
-</ul>
-
-</td></tr>
+  <tr>
+    <th align="left" valign="top" scope="row">Currently</th>
+    <td width="740">Product Engineering Intern at <strong>Veridia World</strong> · Computer science at <strong>SKIT</strong>, class of 2027.</td>
+  </tr>
+  <tr>
+    <th align="left" valign="top" scope="row">Full-stack</th>
+    <td>Built <strong>React dashboards</strong> and <strong>PostgreSQL-backed APIs</strong> for exploring link traffic.</td>
+  </tr>
+  <tr>
+    <th align="left" valign="top" scope="row">Automation</th>
+    <td>My Python browser workflows at Veridia processed <strong>879 websites in one day</strong>.</td>
+  </tr>
+  <tr>
+    <th align="left" valign="top" scope="row">Search</th>
+    <td>My document search tool shows the <strong>source passage</strong> alongside each answer.</td>
+  </tr>
 </table>
 
 <h2><picture><source media="(max-width: 820px)" srcset="./assets/rooftop/experience-heading.svg 1.75x"><img src="./assets/rooftop/experience-heading.svg" alt="My Experience"></picture></h2>

@@ -1,1 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="82" height="26" viewBox="0 0 82 26" role="img" aria-label="LinkedIn"><style>svg{color:#245d92}@media(prefers-color-scheme:dark){svg{color:#83c4fc}}</style><g stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="16" height="16" rx="2" fill="#0a66c2" stroke="none"/><path stroke="white" stroke-width="1.8" d="M6 11v6m0-9v.2m4 3v6m0-3.7q4-4.2 4 0V17"/></g><text x="22" y="18" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="currentColor">LinkedIn</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="36" viewBox="0 0 104 36" role="img" aria-labelledby="title">
+  <title id="title">LinkedIn</title>
+  <style>
+    svg { color: #253c37; }
+    .button { fill: #ffffff; stroke: #a0b3ad; }
+    @media (prefers-color-scheme: dark) {
+      svg { color: #e5eee9; }
+      .button { fill: #172420; stroke: #526b62; }
+    }
+  </style>
+  <rect class="button" x=".5" y=".5" width="103" height="35" rx="8"/>
+  <g transform="translate(11 10)" stroke="currentColor" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="1" width="14" height="14" rx="2"/><path d="M4.5 7v4.7m0-7v.1M7.5 7v4.7m0-2.9c0-2.5 4-2.6 4 .2v2.7"/>
+  </g>
+  <text x="33" y="23" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="currentColor">LinkedIn</text>
+</svg>

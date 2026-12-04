@@ -1,1 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="62" height="26" viewBox="0 0 62 26" role="img" aria-label="Email"><style>svg{color:#245d92}@media(prefers-color-scheme:dark){svg{color:#83c4fc}}</style><g stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="16" height="12" rx="2"/><path d="m3 8 7 5 7-5"/></g><text x="22" y="18" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="currentColor">Email</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="82" height="36" viewBox="0 0 82 36" role="img" aria-labelledby="title">
+  <title id="title">Email</title>
+  <style>
+    svg { color: #253c37; }
+    .button { fill: #ffffff; stroke: #a0b3ad; }
+    @media (prefers-color-scheme: dark) {
+      svg { color: #e5eee9; }
+      .button { fill: #172420; stroke: #526b62; }
+    }
+  </style>
+  <rect class="button" x=".5" y=".5" width="81" height="35" rx="8"/>
+  <g transform="translate(11 10)" stroke="currentColor" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="3" width="14" height="10" rx="2"/><path d="m2 4 6 4.7L14 4"/>
+  </g>
+  <text x="33" y="23" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="currentColor">Email</text>
+</svg>
