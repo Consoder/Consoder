@@ -1,6 +1,8 @@
 <h1 align="center"><img src="./assets/rooftop/kartik-wordmark.svg" width="960" alt="Kartik Bhargava"></h1>
 
-<p align="center">Full-stack &amp; backend engineer · <a href="https://kartik-portfolio-6k36.vercel.app/">Portfolio ↗</a> · <a href="https://www.linkedin.com/in/kartik-bhargava-248796257">LinkedIn</a> · <a href="mailto:kartikbhargava1111@gmail.com">Email</a></p>
+<p align="center"><img src="./assets/rooftop/engineer-subheading.svg" alt="Full-stack &amp; Backend Engineer" width="480"></p>
+
+<p align="center"><a href="https://kartik-portfolio-6k36.vercel.app/">Portfolio ↗</a> · <a href="https://www.linkedin.com/in/kartik-bhargava-248796257">LinkedIn</a> · <a href="mailto:kartikbhargava1111@gmail.com">Email</a></p>
 
 <a href="https://kartik-portfolio-6k36.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/rooftop/midnight-studio.jpg"><img src="./assets/rooftop/after-hours.gif" alt="Kartik’s rooftop studio after dark. The illustrated city and portrait dissolve into ASCII and return." width="960"></picture></a>
 
