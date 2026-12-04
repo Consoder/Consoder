@@ -96,8 +96,8 @@
 <h2><picture><source media="(max-width: 820px)" srcset="./assets/rooftop/experience-heading.svg 1.75x"><img src="./assets/rooftop/experience-heading.svg" alt="My Experience"></picture></h2>
 
 <table><tr><td width="900" valign="top">
-<h3>Veridia World</h3>
-<p><strong>Product Engineering Intern</strong><br><code>Nov 2026 – present</code></p>
+<h3>Product Engineering Intern</h3>
+<p>Veridia World<br><code>Nov 2026 – present</code></p>
 <ul>
 <li>Designed KNOCK, a B2B outreach platform for <strong>3,323 leads</strong>. Its browser automation processed <strong>879 websites in one day</strong>.</li>
 <li>Developed 20 Python modules with <strong>195 passing tests</strong> across 6,200+ lines of application and test code.</li>
@@ -106,8 +106,8 @@
 </td></tr></table>
 
 <table><tr><td width="900" valign="top">
-<h3>Wisflux Pvt. Ltd.</h3>
-<p><strong>Software Engineer Intern</strong><br><code>May – Jul 2026</code></p>
+<h3>Software Engineer Intern</h3>
+<p>Wisflux Pvt. Ltd.<br><code>May – Jul 2026</code></p>
 <ul>
 <li>Built REST APIs and PostgreSQL data modules for a link analytics platform.</li>
 <li>Implemented JWT and Google OAuth sign-in, and built interactive dashboards for exploring link traffic.</li>
@@ -116,8 +116,8 @@
 </td></tr></table>
 
 <table><tr><td width="900" valign="top">
-<h3>KisTechno Software Pvt. Ltd.</h3>
-<p><strong>Python &amp; Machine Learning Intern</strong><br><code>May – Jul 2025</code></p>
+<h3>Python &amp; Machine Learning Intern</h3>
+<p>KisTechno Software Pvt. Ltd.<br><code>May – Jul 2025</code></p>
 <ul>
 <li>Trained a steering model on <strong>4,500+ driving frames</strong> using behavioral cloning. It reached <strong>94.1% validation accuracy</strong>.</li>
 <li>Kept the network to 121K trainable parameters so it could predict steering at about <strong>25 FPS on CPU</strong>.</li>
@@ -126,8 +126,8 @@
 </td></tr></table>
 
 <table><tr><td width="900" valign="top">
-<h3>KisTechno Software Pvt. Ltd.</h3>
-<p><strong>Frontend Developer Intern</strong><br><code>Jun – Jul 2024</code></p>
+<h3>Frontend Developer Intern</h3>
+<p>KisTechno Software Pvt. Ltd.<br><code>Jun – Jul 2024</code></p>
 <ul>
 <li>Built responsive React dashboards from reusable components for desktop and mobile.</li>
 <li>Used code splitting and lazy loading to reduce the JavaScript needed on the first visit and keep the frontend easier to maintain.</li>
