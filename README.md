@@ -12,33 +12,37 @@ When I design an API, I start with one question: **what does the person clicking
 
 <img src="./assets/rooftop/request-path.svg" alt="An API serves a cached response while a queue sends background work to a worker." width="560">
 
-## My Experience
+<h2><img src="./assets/rooftop/experience-heading.svg" width="368" alt="My Experience"></h2>
 
 ### Veridia World
 
-**Product Engineering Intern** · Nov 2026–present
+**Product Engineering Intern**  
+`Nov 2026 – present`
 
-- Build reporting workflows for KNOCK, a B2B outreach platform.
-- Design recovery steps so interrupted outreach jobs can resume.
+- Built KNOCK, an outreach platform for **3,323 business leads**, with dashboards that track outreach activity.
+- Added crash recovery and health monitoring so interrupted jobs can resume and failures are visible.
 
 ### Wisflux
 
-**Software Engineering Intern** · May–Jul 2026
+**Software Engineering Intern**  
+`May – Jul 2026`
 
-- Built REST APIs and sign-in flows for a link analytics platform.
-- Built dashboards for exploring link traffic by campaign, device, and location.
+- Built REST APIs backed by PostgreSQL and added Google sign-in for a link analytics platform.
+- Built dashboards that let link owners explore traffic by campaign, device, and location.
 
 ### KisTechno
 
-**Python & ML Intern** · May–Jul 2025
+**Python & Machine Learning Intern**  
+`May – Jul 2025`
 
-- Trained a steering model on 4,500+ driving frames and ran it in a Pygame simulator.
-- Added Grad-CAM overlays to show which parts of the road influenced each turn.
+- Trained a steering model on **4,500+ driving frames**. It ran at about **25 FPS on CPU** in a Pygame simulator.
+- Added Grad-CAM overlays to inspect which parts of the road influenced each steering decision.
 
-**Frontend Developer Intern** · Jun–Jul 2024
+**Frontend Developer Intern**  
+`Jun – Jul 2024`
 
 - Built reusable React dashboard components for desktop and mobile.
-- Used code splitting and lazy loading to reduce the amount of JavaScript loaded on startup.
+- Split the application into smaller bundles and loaded components on demand to reduce the initial JavaScript download.
 
 ## Toolkit
 
