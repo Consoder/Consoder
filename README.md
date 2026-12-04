@@ -14,6 +14,8 @@
 <a name="about-me"></a>
 <h2><picture><source media="(max-width: 820px)" srcset="./assets/rooftop/about-heading.svg 1.75x"><img src="./assets/rooftop/about-heading.svg" alt="About Me"></picture></h2>
 
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/rooftop/kartik-hiii-still.png"><img align="right" width="24%" src="./assets/rooftop/kartik-hiii.gif" alt="Hand-drawn Kartik waves and says hiii"></picture>
+
 <p><strong>I’m Kartik, a full-stack engineer with a focus on backend systems.</strong> I’m studying computer science at SKIT and building software across the stack, from React dashboards to APIs and background workers. I like tracing a feature all the way from a click on the screen to the code that handles it.</p>
 
 <p><strong>What I build.</strong> At Veridia World, I worked on an outreach platform for <strong>3,323 business leads</strong>. I built reporting workflows and added recovery steps so an interrupted job could resume. At Wisflux, I worked on the other side of that experience, turning link activity into dashboards people could explore.</p>
