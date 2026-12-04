@@ -84,12 +84,36 @@
 </ul>
 </td></tr></table>
 
-## Toolkit
+<a name="toolkit"></a>
+<a name="tech-stack"></a>
+<h2><picture><source media="(max-width: 820px)" srcset="./assets/rooftop/tech-stack-heading.svg 1.75x"><img src="./assets/rooftop/tech-stack-heading.svg" alt="Tech Stack"></picture></h2>
 
-**Languages** · TypeScript, JavaScript, Python, SQL, C++, C  
-**Interfaces & APIs** · React, Next.js, Tailwind CSS, GSAP, Node.js, Express, FastAPI  
-**Data & ML** · PostgreSQL, MongoDB, Redis, TensorFlow, OpenCV  
-**Delivery** · Docker, GitHub Actions, AWS
+<table>
+  <tr>
+    <th align="left" valign="top" scope="row">Languages</th>
+    <td width="800"><code>TypeScript</code> <code>JavaScript</code> <code>Python</code> <code>SQL</code> <code>C++</code> <code>C</code></td>
+  </tr>
+  <tr>
+    <th align="left" valign="top" scope="row">Frontend</th>
+    <td><code>React</code> <code>Next.js</code> <code>Tailwind CSS</code> <code>GSAP</code></td>
+  </tr>
+  <tr>
+    <th align="left" valign="top" scope="row">Backend</th>
+    <td><code>Node.js</code> <code>Express</code> <code>FastAPI</code></td>
+  </tr>
+  <tr>
+    <th align="left" valign="top" scope="row">Databases</th>
+    <td><code>PostgreSQL</code> <code>MongoDB</code> <code>Redis</code></td>
+  </tr>
+  <tr>
+    <th align="left" valign="top" scope="row">ML &amp; vision</th>
+    <td><code>TensorFlow</code> <code>OpenCV</code></td>
+  </tr>
+  <tr>
+    <th align="left" valign="top" scope="row">Deployment</th>
+    <td><code>Docker</code> <code>GitHub Actions</code> <code>AWS</code></td>
+  </tr>
+</table>
 
 ## Education & highlights
 
