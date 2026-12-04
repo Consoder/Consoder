@@ -19,12 +19,11 @@
 <table>
 <tr><td width="900" valign="top">
 
-<p>I’m Kartik, a computer science student at SKIT and a <strong>product engineering intern at Veridia World</strong>. I build across the stack, from React dashboards to the workers behind them. I like following a click through a system to see what the user actually experiences.</p>
-
 <ul>
-<li><strong>Backend engineering.</strong> I tested a short-link service with its analytics queue paused. The visitor reached the destination immediately, and the dashboard counted the click once the worker caught up.</li>
-<li><strong>Reliable automation.</strong> At Veridia, I built browser workflows that processed <strong>879 websites in one day</strong>, with rate limits and recovery steps for interrupted jobs.</li>
-<li><strong>Verifiable AI.</strong> In document search, I show the passage behind an answer. In my driving simulator, I use Grad-CAM to show which parts of the road influenced a turn.</li>
+<li>I study <strong>computer science at SKIT</strong> (class of 2027) and work as a <strong>Product Engineering Intern at Veridia World</strong>.</li>
+<li>I build <strong>React dashboards</strong> and <strong>PostgreSQL-backed APIs</strong> to help people explore link traffic.</li>
+<li>My <strong>Python browser automation</strong> at Veridia processed <strong>879 websites in one day</strong>.</li>
+<li>I built a <strong>document search tool</strong> that shows the original passage behind each answer.</li>
 </ul>
 
 </td></tr>
