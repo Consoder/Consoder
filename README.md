@@ -9,7 +9,9 @@
 
 ## About Me
 
-**I follow loose threads.** I’m Kartik, a full-stack engineer who likes figuring out what happens behind the screen. When a steering model turns left, I want to see which pixels mattered. When an automation stops halfway through a job, I want to know exactly where it can pick up again.
+### I’m Kartik. I build full-stack software, and I like knowing what happens on the other side of a click.
+
+I follow loose threads. When my driving simulator took a turn, I added an overlay so I could see which pixels influenced the steering model. That same curiosity shows up in my backend work: if a job stops halfway through, I want to know what finished, what failed, and where it can safely resume.
 
 <a href="https://kartik-portfolio-6k36.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/rooftop/midnight-studio.jpg"><img src="./assets/rooftop/after-hours.gif" alt="Kartik’s rooftop studio after dark. The illustrated city and portrait dissolve into ASCII and return." width="960"></picture></a>
 
