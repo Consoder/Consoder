@@ -7,7 +7,7 @@
       </h3>
       <p>🟢 <strong>Open to work</strong> · SDE, backend &amp; full-stack roles, including remote</p>
       <p>
-        <a href="https://kartik-portfolio-6k36.vercel.app/"><img width="98" height="36" src="./assets/rooftop/contact-portfolio.svg" alt="Portfolio"></a>&nbsp;
+        <a href="https://kartikbhargava.vercel.app/"><img width="98" height="36" src="./assets/rooftop/contact-portfolio.svg" alt="Portfolio"></a>&nbsp;
         <a href="https://www.linkedin.com/in/kartik-bhargava-248796257"><img width="96" height="36" src="./assets/rooftop/contact-linkedin.svg" alt="LinkedIn"></a>&nbsp;
         <a href="mailto:kartikbhargava1111@gmail.com"><img width="77" height="36" src="./assets/rooftop/contact-email.svg" alt="Email"></a>
       </p>
@@ -20,6 +20,18 @@
     </td>
   </tr>
 </table>
+
+I'm Kartik Bhargava ([@Consoder](https://github.com/Consoder)), a software engineer working on backend services, full-stack applications and workflow automation. My [portfolio](https://kartikbhargava.vercel.app/) connects the code below to the engineering decisions behind it.
+
+## Selected projects
+
+| Project | What it does |
+| --- | --- |
+| [Pulse.io](https://github.com/Consoder/Pulse.io) | Resolves short links with Redis and records visits through a BullMQ worker. [Trace a click from redirect to dashboard](https://kartikbhargava.vercel.app/work/pulse-io). |
+| [DocPilot](https://github.com/Consoder/DocPilot) | Combines keyword and vector search to retrieve cited passages from documents. [See how passages are ranked](https://kartikbhargava.vercel.app/work/docpilot). |
+| [ROASTCODE](https://github.com/Consoder/ROASTCODE) | Reviews code snippets with Gemini, validates structured findings and estimates time complexity. |
+| [CivicPulse](https://github.com/Consoder/CivicPulse) | Maps civic reports and helps triage them by urgency and responsible team. |
+| [Vision-Based Autonomous Navigation System](https://github.com/Consoder/Vision-Based-Autonomous-Navigation-System) | Uses behavioral cloning to predict steering from camera frames in a Pygame driving simulator. |
 
 <a name="about-me"></a>
 <h2><picture><source media="(max-width: 820px)" srcset="./assets/rooftop/about-heading.svg 1.75x"><img src="./assets/rooftop/about-heading.svg" alt="About Me"></picture></h2>
