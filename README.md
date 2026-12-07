@@ -29,7 +29,7 @@ I'm Kartik Bhargava ([@Consoder](https://github.com/Consoder)), a software engin
 | --- | --- |
 | [Pulse.io](https://github.com/Consoder/Pulse.io) | Resolves short links with Redis and records visits through a BullMQ worker. [Trace a click from redirect to dashboard](https://kartikbhargava.vercel.app/work/pulse-io). |
 | [DocPilot](https://github.com/Consoder/DocPilot) | Combines keyword and vector search to retrieve cited passages from documents. [See how passages are ranked](https://kartikbhargava.vercel.app/work/docpilot). |
-| [ROASTCODE](https://github.com/Consoder/ROASTCODE) | Reviews code snippets with Gemini, validates structured findings and estimates time complexity. |
+| [ROASTCODE](https://github.com/Consoder/ROASTCODE) | Reviews code snippets with Gemini, validates structured findings and estimates time complexity. [See how the API and UI are tested](https://kartikbhargava.vercel.app/work/roastcode). |
 | [CivicPulse](https://github.com/Consoder/CivicPulse) | Maps civic reports and helps triage them by urgency and responsible team. |
 | [Vision-Based Autonomous Navigation System](https://github.com/Consoder/Vision-Based-Autonomous-Navigation-System) | Uses behavioral cloning to predict steering from camera frames in a Pygame driving simulator. |
 
